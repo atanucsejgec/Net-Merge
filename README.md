@@ -8,13 +8,16 @@
 > networks block those, so a working connection wrongly shows "no internet". This fork also tries OpenDNS, Microsoft
 > and Apple addresses.
 >
-> **Install the fixed version (Linux):**
-> ```
-> git clone https://github.com/atanucsejgec/Net-Merge.git
-> cd Net-Merge
-> sh install-local.sh
-> ```
-> The other install commands and downloads below are the official version, without this fix.
+> <a href="https://github.com/atanucsejgec/Net-Merge/releases/latest/download/Net-Merge.deb"><img src="docs/download-linux.svg" alt="Download for Linux" width="222"></a>
+>
+> **Install the fixed version (Ubuntu or Debian, 64-bit Intel/AMD):**
+> 1. Press the button above to download `Net-Merge.deb`.
+> 2. Double-click the file and press **Install**. If it opens as an archive, right-click it and choose **Open With → App Center**.
+> 3. App Center may warn that the app is from a third party. Press **Install** again and enter your password.
+> 4. Open **net-merge** from the app menu.
+>
+> It replaces the official net-merge if you have it. On other Linux systems, clone this repository and run
+> `sh install-local.sh`. The other install commands and downloads below are the official version, without this fix.
 
 <p align="center">
   <img src="docs/icon.png" width="128" alt="net-merge icon">
