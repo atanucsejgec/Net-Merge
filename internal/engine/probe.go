@@ -9,7 +9,9 @@ import (
 
 // Internet reachability probes: a TCP connect to a well-known anycast IP, bound to the NIC.
 var probeTargets = [2][]string{
-	Fam4: {"1.1.1.1:443", "8.8.8.8:443"},
+	// Local patch: extra fallbacks for networks that block public DNS IPs (1.1.1.1, 8.8.8.8):
+	// OpenDNS, Microsoft and Apple anycast endpoints.
+	Fam4: {"1.1.1.1:443", "8.8.8.8:443", "208.67.222.222:443", "13.107.42.14:443", "17.253.144.10:443"},
 	Fam6: {"[2606:4700:4700::1111]:443", "[2001:4860:4860::8888]:443"},
 }
 
