@@ -1,3 +1,21 @@
+> [!NOTE]
+> **This is a fork of [net-merge/net-merge](https://github.com/net-merge/net-merge)**, created by
+> [Rohit Mahto](https://github.com/rohit267) and its contributors. All credit for net-merge goes to them; it is
+> used here under their [MIT License](LICENSE). This fork only adds a small Linux fix by
+> [Atanu Biswas](https://github.com/atanucsejgec).
+>
+> **What the fix does:** net-merge checks each connection by reaching 1.1.1.1 and 8.8.8.8. Some college and office
+> networks block those, so a working connection wrongly shows "no internet". This fork also tries OpenDNS, Microsoft
+> and Apple addresses.
+>
+> **Install the fixed version (Linux):**
+> ```
+> git clone https://github.com/atanucsejgec/Net-Merge.git
+> cd Net-Merge
+> sh install-local.sh
+> ```
+> The other install commands and downloads below are the official version, without this fix.
+
 <p align="center">
   <img src="docs/icon.png" width="128" alt="net-merge icon">
 </p>
